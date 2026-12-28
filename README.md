@@ -31,3 +31,12 @@ For the alternative Unity compiler build, use a local HS2 installation with BepI
 ```
 
 Pass `-EditorDir` if your Unity editor is installed elsewhere. The script writes the compiled DLL under `build/BepInEx/plugins/`.
+
+## License
+
+Copyright (C) 2026 itsnttt
+
+This plugin is available under the [HS2 Eyelid Fix Non-Commercial License](LICENSE).
+You may use, modify and share it for free for non-commercial purposes. Keep the copyright notice and license, credit itsnttt and identify any changes.
+
+**Commercial use requires prior written permission from itsnttt.** This includes sales, paid mod packs and subscriber-only downloads. [Request permission on GitHub](https://github.com/itsnttt/HS2-EyelidFix/issues/new) and wait for written approval before proceeding.
